@@ -1,0 +1,82 @@
+.recipe {
+    background-color: white;
+    margin: 15px auto;
+    padding: 15px 45px;
+    text-align: center;
+    width: fit-content;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.recipe-header {
+    height: auto;
+    width: auto;
+    border-radius: 10px; 
+    overflow: hidden;
+    box-shadow: 0px 6px 6px 6px rgba(0, 0, 0, 0.08);
+}
+
+.recipe-header h1 {
+    background: linear-gradient(to right, rgb(205, 255, 205), rgb(247, 230, 202));
+    font-size: 50px;
+    padding: 15px;
+}
+
+.recipe-header img {
+    display: block;
+    height: auto;
+    width: 70vw;
+    aspect-ratio: 100 / 12;
+    object-fit: cover;
+}
+
+.ingredients,
+.instructions {
+    display: inline-block;
+    box-sizing: border-box;
+    vertical-align: top;
+    width: calc(50% - 10px);
+    text-align: left;
+    list-style-position: inside;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.ingredients h2,
+.instructions h2 {
+    color: rgb(76, 146, 76);
+}
+
+.ingredients h2 {
+    padding-left: 10px;
+    border-left: 8px solid rgb(76, 146, 76);
+}
+
+.ingredients {
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: rgb(236, 236, 236);
+    padding: 15px;
+    margin-right: 15px;
+}
+
+.ingredients ul {
+    list-style-type: circle;
+    padding: 10px;
+}
+
+.ingredients-list li::marker {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.instructions {
+    padding: 0px 15px;
+    border-left: 8px solid rgb(76, 146, 76);
+}
+
+.instructions-list li::marker {
+    color: rgb(76, 146, 76);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
